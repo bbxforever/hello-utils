@@ -1,10 +1,10 @@
 def greet(name: str) -> str:
-    """Return a greeeting message for the given name."""
+    """Return a greeting message for the given name."""
     return f"Hello, {name}!"
 
 
 def add(a: int, b: int) -> int:
-    """Return the sum of too numbers."""
+    """Return the sum of two numbers."""
     return a + b
 
 
